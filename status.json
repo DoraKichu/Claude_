@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:11:01+08:00",
+ "updated": "2026-11-29T21:16:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -8,8 +8,8 @@
   },
   {
    "seat": "diaochan",
-   "state": "working",
-   "task": "寫週報、派下週工作"
+   "state": "idle",
+   "task": "下次週報 週日 20:41"
   },
   {
    "seat": "huangyueying",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 6866 分鐘沒抓到價格"
+   "task": "已 6871 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
