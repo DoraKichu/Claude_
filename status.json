@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T18:01:01+08:00",
+ "updated": "2026-11-29T18:06:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
-   "state": "idle",
-   "task": "下次經營會議 明天 11:37"
+   "state": "meeting",
+   "task": "經營會議中：KPI、策略辯論、派工"
   },
   {
    "seat": "diaochan",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "idle",
-   "task": "下次上班 週日 15:43"
+   "state": "working",
+   "task": "回測中：A空頭全擋夾層_穩健性"
   },
   {
    "seat": "zhenji",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 6676 分鐘沒抓到價格"
+   "task": "已 6681 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
