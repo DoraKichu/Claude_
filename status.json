@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:26:01+08:00",
+ "updated": "2026-11-29T19:31:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -34,12 +34,12 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 6761 分鐘沒抓到價格"
+   "task": "已 6766 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
    "state": "working",
-   "task": "轉錄直播逐字稿 309/313 集"
+   "task": "轉錄直播逐字稿 311/313 集"
   },
   {
    "seat": "zhurong",
