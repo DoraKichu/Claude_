@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:36:02+08:00",
+ "updated": "2026-12-01T21:41:02+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "idle",
-   "task": "待辦：⓪-12 BTC 日線盤整（非多頭也非空頭，btc_regime 定義）也不開新…"
+   "state": "working",
+   "task": "回測中：B_BTC盤整全擋"
   },
   {
    "seat": "zhenji",
@@ -34,12 +34,12 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 9771 分鐘沒抓到價格"
+   "task": "已 9776 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
-   "state": "idle",
-   "task": "暫停中，已完成 311/313 集"
+   "state": "working",
+   "task": "轉錄直播逐字稿 311/313 集"
   },
   {
    "seat": "zhurong",
