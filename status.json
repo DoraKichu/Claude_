@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:26:01+08:00",
+ "updated": "2026-12-03T22:31:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "working",
-   "task": "回測中：資料漂移核對"
+   "state": "idle",
+   "task": "待辦：⓪-19 A2"
   },
   {
    "seat": "zhenji",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 12701 分鐘沒抓到價格"
+   "task": "已 12706 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
