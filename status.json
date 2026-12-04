@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:36:01+08:00",
+ "updated": "2026-12-04T22:41:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "working",
-   "task": "回測中：A2_只做空_新幣考場"
+   "state": "idle",
+   "task": "待辦：⓪-22A2 目標「80% 見好就收」：rr 2.0→1.6，對照 ⓪-20 的…"
   },
   {
    "seat": "zhenji",
@@ -34,12 +34,12 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 14151 分鐘沒抓到價格"
+   "task": "已 14156 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
-   "state": "idle",
-   "task": "暫停中，已完成 311/313 集"
+   "state": "working",
+   "task": "轉錄直播逐字稿 311/313 集"
   },
   {
    "seat": "zhurong",
