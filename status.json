@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:46:02+08:00",
+ "updated": "2026-12-05T18:51:02+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "working",
-   "task": "回測中：B5p_空頭放空"
+   "state": "idle",
+   "task": "待辦：下一班先做"
   },
   {
    "seat": "zhenji",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 15361 分鐘沒抓到價格"
+   "task": "已 15366 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
