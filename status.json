@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:46:01+08:00",
+ "updated": "2026-12-06T10:51:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -18,8 +18,8 @@
   },
   {
    "seat": "zhenji",
-   "state": "idle",
-   "task": "待分析 1 集 · 下次 今天 11:47"
+   "state": "working",
+   "task": "拆解直播招式：20261205"
   },
   {
    "seat": "xiaoqiao",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 16321 分鐘沒抓到價格"
+   "task": "已 16326 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
