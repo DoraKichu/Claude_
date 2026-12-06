@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:31:01+08:00",
+ "updated": "2026-12-07T02:36:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "working",
-   "task": "回測中：B5p_HS改判M頭"
+   "state": "idle",
+   "task": "待辦：⓪-30 斐波二次突破"
   },
   {
    "seat": "zhenji",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 17266 分鐘沒抓到價格"
+   "task": "已 17271 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
