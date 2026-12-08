@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:26:01+08:00",
+ "updated": "2026-12-09T01:31:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "idle",
-   "task": "待辦：⓪-35背離改用「RSI 轉折低點」判定，其餘同 ⓪-33 V1，對照價格轉折版…"
+   "state": "working",
+   "task": "回測中：A_週線RSI轉折低點"
   },
   {
    "seat": "zhenji",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "error",
-   "task": "已 20081 分鐘沒抓到價格"
+   "task": "已 20086 分鐘沒抓到價格"
   },
   {
    "seat": "caiwenji",
