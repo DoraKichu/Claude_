@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:41:01+08:00",
+ "updated": "2026-12-11T20:01:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -23,8 +23,8 @@
   },
   {
    "seat": "xiaoqiao",
-   "state": "idle",
-   "task": "下次推播 今天 20:00"
+   "state": "working",
+   "task": "整理模擬倉成果，推播到手機"
   },
   {
    "seat": "mifuren",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "working",
-   "task": "盯盤中：2 個幣靠近 Sam 價位"
+   "task": "警報！BEAMX 現價 0.003485 剛穿越 Sam 價位"
   },
   {
    "seat": "caiwenji",
