@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:11:02+08:00",
+ "updated": "2026-12-12T01:26:02+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "working",
-   "task": "盯盤中：2 個幣靠近 Sam 價位"
+   "task": "警報！SUI 現價 0.5739 剛穿越 Sam 價位"
   },
   {
    "seat": "caiwenji",
