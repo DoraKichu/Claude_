@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:41:01+08:00",
+ "updated": "2026-12-12T18:51:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "working",
-   "task": "回測中：B5p_BTC急漲出場"
+   "state": "idle",
+   "task": "待辦：⓪-46 ⓪-30 V2 斐波二次突破（停損 P236）"
   },
   {
    "seat": "zhenji",
