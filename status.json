@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:26:01+08:00",
+ "updated": "2026-12-12T11:31:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -53,8 +53,8 @@
   },
   {
    "seat": "daqiao",
-   "state": "working",
-   "task": "寫每日簡報、檢查系統異常"
+   "state": "idle",
+   "task": "今天簡報已完成 · 下次 今天 21:35"
   },
   {
    "seat": "xingcai",
