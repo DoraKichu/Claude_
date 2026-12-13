@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:46:01+08:00",
+ "updated": "2026-12-13T11:51:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -19,7 +19,7 @@
   {
    "seat": "zhenji",
    "state": "idle",
-   "task": "待分析 1 集 · 下次 今天 11:47"
+   "task": "待分析 1 集 · 下次 週日 11:47"
   },
   {
    "seat": "xiaoqiao",
@@ -28,8 +28,8 @@
   },
   {
    "seat": "mifuren",
-   "state": "working",
-   "task": "更新行情、跑 4 個模擬帳戶"
+   "state": "idle",
+   "task": "下次 今天 12:15"
   },
   {
    "seat": "sunshangxiang",
