@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:41:01+08:00",
+ "updated": "2026-12-15T18:51:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "working",
-   "task": "回測中：RSI超賣最後一殺"
+   "state": "idle",
+   "task": "待辦：⓪-50 ⓪-49 L2"
   },
   {
    "seat": "zhenji",
