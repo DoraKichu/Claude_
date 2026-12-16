@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:16:01+08:00",
+ "updated": "2026-12-16T21:31:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "idle",
-   "task": "待辦：⓪-52 ⓪-51 T1 停損 12%"
+   "state": "working",
+   "task": "回測中：10倍價左側_BTC非多頭"
   },
   {
    "seat": "zhenji",
