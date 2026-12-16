@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:11:01+08:00",
+ "updated": "2026-12-16T12:16:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -29,12 +29,12 @@
   {
    "seat": "mifuren",
    "state": "idle",
-   "task": "下次 今天 12:15"
+   "task": "下次 今天 16:15"
   },
   {
    "seat": "sunshangxiang",
    "state": "working",
-   "task": "盯盤中：9 個幣靠近 Sam 價位"
+   "task": "警報！BTC 現價 44993.8 剛穿越 Sam 價位"
   },
   {
    "seat": "caiwenji",
