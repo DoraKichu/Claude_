@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:46:01+08:00",
+ "updated": "2026-12-18T18:51:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -13,8 +13,8 @@
   },
   {
    "seat": "huangyueying",
-   "state": "working",
-   "task": "回測中：B5p_1h重播"
+   "state": "idle",
+   "task": "待辦：⓪-56 稽核，規則一字不改"
   },
   {
    "seat": "zhenji",
