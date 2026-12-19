@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:06:02+08:00",
+ "updated": "2026-12-19T08:11:01+08:00",
  "staff": [
   {
    "seat": "zhuge",
@@ -34,7 +34,7 @@
   {
    "seat": "sunshangxiang",
    "state": "working",
-   "task": "盯盤中：12 個幣靠近 Sam 價位"
+   "task": "警報！ETH 現價 1521.72 剛穿越 Sam 價位"
   },
   {
    "seat": "caiwenji",
